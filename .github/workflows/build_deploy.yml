@@ -17,8 +17,7 @@ jobs:
 
     - name: build static html
       run: |
-        python -m pip install --upgrade pip
-        pip install uv
+        curl -LsSf https://astral.sh/uv/install.sh | sh
         uv sync
         uv run make html
 

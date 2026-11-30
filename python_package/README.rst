@@ -12,12 +12,6 @@ Install uv with:
 
 ::
 
-    python -m pip install uv
-
-or
-
-::
-
     curl -LsSf https://astral.sh/uv/install.sh | sh
 
 
@@ -28,7 +22,7 @@ Create a project folder and execute the commands
 
 ::
 
-    uv python install 3.12
+    uv python install 3.13.17
     uv init
 
 Check which files have been created.

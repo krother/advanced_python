@@ -3,7 +3,7 @@ name = "advanced-python"
 version = "0.1.0"
 description = "Materials for advanced Python courses"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = "==3.13.18"
 dependencies = [
     "sphinx",
     "sphinx-design",
